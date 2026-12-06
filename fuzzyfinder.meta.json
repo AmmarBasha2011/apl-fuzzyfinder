@@ -1,0 +1,50 @@
+{
+ "lib": "fuzzyfinder",
+ "top": "fuzzyfinder",
+ "roots": [
+  "fuzzyfinder"
+ ],
+ "title": "مكتبة fuzzyfinder — مكتبة docs للغة APL للغة APL",
+ "funcs": 3,
+ "consts": 1,
+ "mods": [
+  "fuzzyfinder",
+  "fuzzyfinder.main"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 0,
+ "names_added": 4,
+ "names_published_name_taken": [],
+ "func_items": {
+  "دوكس_مين_فوزيفيندير": "fuzzyfinder.main.fuzzyfinder",
+  "دوكس_مين_هيغليغت_سوبسترينج": "fuzzyfinder.main.highlight_substring",
+  "دوكس_يكسبورت": "fuzzyfinder.export"
+ },
+ "const_items": {
+  "دوكس_مين_ANSI_RESET": "fuzzyfinder.main.ANSI_RESET"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "fuzzyfinder": {
+    "distributions": {
+     "fuzzyfinder": "2.3.0"
+    },
+    "paths": 4
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "docs": {
+   "added": 0,
+   "removed": 7
+  },
+  "fuzzyfinder": {
+   "added": 4,
+   "removed": 0
+  }
+ },
+ "words_before": 7,
+ "words_after": 4
+}
