@@ -1,32 +1,29 @@
 """مولّد تلقائياً — مكتبة fuzzyfinder لـ APL.
 
-مكتبة docs للغة APL.
+مكتبة fuzzyfinder — مكتبة docs للغة APL للغة APL.
 
-كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية docs، وتُرجم كل اسم إلى مسار
+كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية fuzzyfinder، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
 """
 
 import re
 
 FUZZYFINDER_FUNCS = {
-    "دوكس_جيندوكس_بارس_ارجس": "docs.gendocs.parse_args",
-    "دوكس_جيندوكس_باليت_اسم_رتّب_مفتاح": "docs.gendocs.palette_name_sort_key",
-    "دوكس_جيندوكس_جد_باليتيس": "docs.gendocs.find_palettes",
-    "دوكس_جيندوكس_جين_يماجيس": "docs.gendocs.gen_images",
-    "دوكس_جيندوكس_ريندير_دوك_باج": "docs.gendocs.render_doc_page",
-    "دوكس_جيندوكس_مكدوكس": "docs.gendocs.mkdocs",
-    "دوكس_جيندوكس_مين": "docs.gendocs.main",
+    "دوكس_مين_فوزيفيندير": "fuzzyfinder.main.fuzzyfinder",
+    "دوكس_مين_هيغليغت_سوبسترينج": "fuzzyfinder.main.highlight_substring",
+    "دوكس_يكسبورت": "fuzzyfinder.export",
 }
 
 FUZZYFINDER_CONSTS = {
+    "دوكس_مين_ANSI_RESET": "fuzzyfinder.main.ANSI_RESET",
 }
 
-IMPORT_MODULES = ['docs', 'docs.gendocs']
-IMPORT_CHECK = r"(?<![\w.])(?:docs)\."
+IMPORT_MODULES = ['fuzzyfinder', 'fuzzyfinder.main']
+IMPORT_CHECK = r"(?<![\w.])(?:fuzzyfinder)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 FUZZYFINDER_HELP = [
-    "# fuzzyfinder - مكتبة docs للغة APL",
+    "# fuzzyfinder - مكتبة fuzzyfinder — مكتبة docs للغة APL للغة APL",
 ]
 
 _FUZZYFINDER_TOKEN = re.compile(
