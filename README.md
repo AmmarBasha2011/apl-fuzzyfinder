@@ -24,14 +24,11 @@ pip install fuzzyfinder
 
 ## الكلمات اللي بتضيفها
 
-**7 عنصراً عربياً** (الدوال: 7، الثوابت: 0).
+**4 عنصراً عربياً** (الدوال: 3، الثوابت: 1).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `دوكس_جيندوكس_بارس_ارجس` | `docs.gendocs.parse_args` | دالة |
-| `دوكس_جيندوكس_باليت_اسم_رتّب_مفتاح` | `docs.gendocs.palette_name_sort_key` | دالة |
-| `دوكس_جيندوكس_جد_باليتيس` | `docs.gendocs.find_palettes` | دالة |
-| `دوكس_جيندوكس_جين_يماجيس` | `docs.gendocs.gen_images` | دالة |
-| `دوكس_جيندوكس_ريندير_دوك_باج` | `docs.gendocs.render_doc_page` | دالة |
-| `دوكس_جيندوكس_مكدوكس` | `docs.gendocs.mkdocs` | دالة |
-| `دوكس_جيندوكس_مين` | `docs.gendocs.main` | دالة |
+| `دوكس_مين_فوزيفيندير` | `fuzzyfinder.main.fuzzyfinder` | دالة |
+| `دوكس_مين_هيغليغت_سوبسترينج` | `fuzzyfinder.main.highlight_substring` | دالة |
+| `دوكس_يكسبورت` | `fuzzyfinder.export` | دالة |
+| `دوكس_مين_ANSI_RESET` | `fuzzyfinder.main.ANSI_RESET` | ثابت |
